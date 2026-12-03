@@ -1,11 +1,11 @@
 ![image](https://github.com/user-attachments/assets/5cd0822e-9d43-43e3-89cb-9aaa5474c650)
-<h1>Hi I am Yit</h1>
+# $ whoami
 I'm a Software engineer graduated at <a href="https://www.yorksj.ac.uk/">York St John University</a>
 and a Full-Stack Developer, with a passion for building Web applications, exploring new technologies, creating efficient and maintainable software.
 
 I fully enjoy working across the stack, crafting intuitive user interfaces to developing backend services and exploring Linux environments.
 
-# $ whoami
+# $cat Features.txt
 
 - Full-stack Developer
 
